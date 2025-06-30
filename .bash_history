@@ -155,3 +155,13 @@ git commit -m "Initial commit"
 git init
 git config user.name "Hamidtazi79"
 git config user.email "hamidboukhriss02@gmail.com"
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com/hamidtazi79/Wanderwisesmart.git
+git push -u origin main
+Hamidtazi79 
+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
+git init
+git config user.name "Hamidtazi79"
+git config user.email "hamidboukhriss02@gmail.com"

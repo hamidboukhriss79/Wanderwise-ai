@@ -36,3 +36,17 @@
 2025-06-30 20:31:49.987 [info] Marked extension as removed pkief.material-icon-theme-5.23.0-universal
 2025-06-30 20:33:59.290 [info] [127.0.0.1][3d7bdd51][ManagementConnection] The client has reconnected.
 2025-06-30 20:33:59.390 [info] [127.0.0.1][fd9a8af5][ExtensionHostConnection] The client has reconnected.
+2025-06-30 20:38:46.627 [info] [127.0.0.1][3d7bdd51][ManagementConnection] The client has reconnected.
+2025-06-30 20:38:46.680 [info] [127.0.0.1][fd9a8af5][ExtensionHostConnection] The client has reconnected.
+2025-06-30 20:41:40.369 [info] [127.0.0.1][3d7bdd51][ManagementConnection] The client has reconnected.
+2025-06-30 20:41:41.237 [info] [127.0.0.1][fd9a8af5][ExtensionHostConnection] The client has reconnected.
+2025-06-30 20:44:00.154 [info] [127.0.0.1][fd9a8af5][ExtensionHostConnection] The client has reconnected.
+2025-06-30 20:44:00.229 [info] [127.0.0.1][3d7bdd51][ManagementConnection] The client has reconnected.
+2025-06-30 20:47:11.049 [info] [127.0.0.1][3d7bdd51][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-06-30 20:47:25.244 [info] [127.0.0.1][3d7bdd51][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-06-30 20:47:25.244 [info] [127.0.0.1][fd9a8af5][ExtensionHostConnection] The client has reconnected.
+2025-06-30 20:47:25.308 [info] [127.0.0.1][3d7bdd51][ManagementConnection] The client has reconnected.
+2025-06-30 20:47:55.231 [info] [127.0.0.1][3d7bdd51][ManagementConnection] The client has reconnected.
+2025-06-30 20:47:55.380 [info] [127.0.0.1][fd9a8af5][ExtensionHostConnection] The client has reconnected.
+2025-06-30 20:48:52.202 [info] [127.0.0.1][3d7bdd51][ManagementConnection] The client has reconnected.
+2025-06-30 20:48:52.235 [info] [127.0.0.1][fd9a8af5][ExtensionHostConnection] The client has reconnected.
