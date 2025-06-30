@@ -1,0 +1,42 @@
+2025-05-12 20:08:47.661 [info] 
+
+
+
+
+2025-05-12 20:08:47.703 [info] Extension host agent started.
+2025-05-12 20:08:51.851 [info] [127.0.0.1][ba2e1f88][ManagementConnection] New connection established.
+2025-05-12 20:08:51.891 [info] [127.0.0.1][0191595b][ExtensionHostConnection] New connection established.
+2025-05-12 20:08:53.716 [info] [127.0.0.1][0191595b][ExtensionHostConnection] <4733> Launched Extension Host Process.
+2025-05-12 20:09:01.784 [info] Getting Manifest... angular.ng-template
+2025-05-12 20:09:01.784 [info] Getting Manifest... eamodio.gitlens
+2025-05-12 20:09:01.785 [info] Getting Manifest... rangav.vscode-thunder-client
+2025-05-12 20:09:01.785 [info] Getting Manifest... rust-lang.rust-analyzer
+2025-05-12 20:09:02.381 [info] Installing extension: rangav.vscode-thunder-client {"productVersion":{"version":"1.94.2-cde","date":"2025-05-04T07:12:33.188Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"installOnlyNewlyAddedFromExtensionPack":true,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"}}
+2025-05-12 20:09:02.387 [info] Installing extension: angular.ng-template {"productVersion":{"version":"1.94.2-cde","date":"2025-05-04T07:12:33.188Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"installOnlyNewlyAddedFromExtensionPack":true,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"}}
+2025-05-12 20:09:02.530 [info] Installing extension: rust-lang.rust-analyzer {"installPreReleaseVersion":true,"productVersion":{"version":"1.94.2-cde","date":"2025-05-04T07:12:33.188Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"installOnlyNewlyAddedFromExtensionPack":true,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"}}
+2025-05-12 20:09:02.600 [info] Installing extension: eamodio.gitlens {"installPreReleaseVersion":true,"productVersion":{"version":"1.94.2-cde","date":"2025-05-04T07:12:33.188Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"installOnlyNewlyAddedFromExtensionPack":true,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"}}
+2025-05-12 20:09:03.961 [error] Could not load vsce-sign module Cannot find package '@vscode/vsce-sign' imported from /google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js
+2025-05-12 20:09:03.962 [info] Extension signature verification is not done: rangav.vscode-thunder-client
+2025-05-12 20:09:04.277 [error] Could not load vsce-sign module Cannot find package '@vscode/vsce-sign' imported from /google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js
+2025-05-12 20:09:04.277 [info] Extension signature verification is not done: angular.ng-template
+2025-05-12 20:09:04.328 [error] Could not load vsce-sign module Cannot find package '@vscode/vsce-sign' imported from /google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js
+2025-05-12 20:09:04.328 [info] Extension signature verification is not done: eamodio.gitlens
+2025-05-12 20:09:04.482 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/rangav.vscode-thunder-client-2.34.4-universal: rangav.vscode-thunder-client
+2025-05-12 20:09:04.495 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/rangav.vscode-thunder-client-2.34.4-universal
+2025-05-12 20:09:04.568 [info] Marked extension as uninstalled rangav.vscode-thunder-client-2.34.3-universal
+2025-05-12 20:09:04.623 [info] Extension installed successfully: rangav.vscode-thunder-client file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-05-12 20:09:04.633 [error] Could not load vsce-sign module Cannot find package '@vscode/vsce-sign' imported from /google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js
+2025-05-12 20:09:04.633 [info] Extension signature verification is not done: rust-lang.rust-analyzer
+2025-05-12 20:09:06.205 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/eamodio.gitlens-2025.5.1202-universal: eamodio.gitlens
+2025-05-12 20:09:06.252 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/eamodio.gitlens-2025.5.1202-universal
+2025-05-12 20:09:06.330 [info] Marked extension as uninstalled eamodio.gitlens-2025.5.502-universal
+2025-05-12 20:09:06.339 [info] Extension installed successfully: eamodio.gitlens file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-05-12 20:09:06.554 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/rust-lang.rust-analyzer-0.4.2456-linux-x64: rust-lang.rust-analyzer
+2025-05-12 20:09:06.571 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/rust-lang.rust-analyzer-0.4.2456-linux-x64
+2025-05-12 20:09:06.621 [info] Marked extension as uninstalled rust-lang.rust-analyzer-0.4.2448-linux-x64
+2025-05-12 20:09:06.632 [info] Extension installed successfully: rust-lang.rust-analyzer file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-05-12 20:09:07.754 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/angular.ng-template-20.0.0-universal: angular.ng-template
+2025-05-12 20:09:07.763 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/angular.ng-template-20.0.0-universal
+2025-05-12 20:09:07.829 [info] Marked extension as uninstalled angular.ng-template-19.2.4-universal
+2025-05-12 20:09:07.862 [info] Extension installed successfully: angular.ng-template file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-05-12 20:09:28.765 [info] [127.0.0.1][ba2e1f88][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.

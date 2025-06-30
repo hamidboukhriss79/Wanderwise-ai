@@ -1,0 +1,156 @@
+2025-05-05 20:07:41.553 [info] 
+
+
+
+
+2025-05-05 20:07:41.571 [info] Extension host agent started.
+2025-05-05 20:07:41.590 [info] Started initializing default profile extensions in extensions installation folder. file:///home/hamidboukhriss79/.codeoss/extensions
+2025-05-05 20:07:41.604 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/hamidboukhriss79/.codeoss/extensions
+2025-05-05 20:07:46.458 [info] [127.0.0.1][3bde4680][ExtensionHostConnection] New connection established.
+2025-05-05 20:07:46.460 [info] [127.0.0.1][faea6589][ManagementConnection] New connection established.
+2025-05-05 20:07:48.389 [info] [127.0.0.1][3bde4680][ExtensionHostConnection] <1267> Launched Extension Host Process.
+2025-05-05 20:09:39.824 [info] Getting Manifest... ms-python.debugpy
+2025-05-05 20:09:40.048 [info] Installing extension: ms-python.debugpy {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"installOnlyNewlyAddedFromExtensionPack":true,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.94.2-cde","date":"2025-04-25T07:11:53.328Z"}}
+2025-05-05 20:09:40.380 [info] Getting Manifest... ms-python.python
+2025-05-05 20:09:41.657 [error] Could not load vsce-sign module Cannot find package '@vscode/vsce-sign' imported from /google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js
+2025-05-05 20:09:41.658 [info] Extension signature verification is not done: ms-python.debugpy
+2025-05-05 20:09:42.128 [info] Getting Manifest... ms-toolsai.jupyter
+2025-05-05 20:09:42.243 [info] Installing extension: ms-toolsai.jupyter {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"installOnlyNewlyAddedFromExtensionPack":true,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.94.2-cde","date":"2025-04-25T07:11:53.328Z"}}
+2025-05-05 20:09:42.645 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/ms-python.debugpy-2025.6.0-linux-x64: ms-python.debugpy
+2025-05-05 20:09:42.656 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/ms-python.debugpy-2025.6.0-linux-x64
+2025-05-05 20:09:42.672 [info] Extension installed successfully: ms-python.debugpy file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-05-05 20:09:42.703 [info] Getting Manifest... ms-toolsai.jupyter-renderers
+2025-05-05 20:09:42.815 [info] Getting Manifest... ms-toolsai.jupyter-keymap
+2025-05-05 20:09:43.109 [info] Getting Manifest... ms-toolsai.vscode-jupyter-cell-tags
+2025-05-05 20:09:43.401 [info] Getting Manifest... ms-toolsai.vscode-jupyter-slideshow
+2025-05-05 20:09:43.730 [info] Installing extension: ms-toolsai.jupyter-renderers {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"installOnlyNewlyAddedFromExtensionPack":true,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.94.2-cde","date":"2025-04-25T07:11:53.328Z"},"context":{"dependecyOrPackExtensionInstall":true}}
+2025-05-05 20:09:43.731 [info] Installing extension: ms-toolsai.jupyter-keymap {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"installOnlyNewlyAddedFromExtensionPack":true,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.94.2-cde","date":"2025-04-25T07:11:53.328Z"},"context":{"dependecyOrPackExtensionInstall":true}}
+2025-05-05 20:09:43.732 [info] Installing extension: ms-toolsai.vscode-jupyter-cell-tags {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"installOnlyNewlyAddedFromExtensionPack":true,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.94.2-cde","date":"2025-04-25T07:11:53.328Z"},"context":{"dependecyOrPackExtensionInstall":true}}
+2025-05-05 20:09:43.732 [info] Installing extension: ms-toolsai.vscode-jupyter-slideshow {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"installOnlyNewlyAddedFromExtensionPack":true,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.94.2-cde","date":"2025-04-25T07:11:53.328Z"},"context":{"dependecyOrPackExtensionInstall":true}}
+2025-05-05 20:09:43.938 [info] Getting Manifest... github.vscode-pull-request-github
+2025-05-05 20:09:44.206 [info] Installing extension: github.vscode-pull-request-github {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"installOnlyNewlyAddedFromExtensionPack":true,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.94.2-cde","date":"2025-04-25T07:11:53.328Z"}}
+2025-05-05 20:09:44.503 [error] Could not load vsce-sign module Cannot find package '@vscode/vsce-sign' imported from /google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js
+2025-05-05 20:09:44.504 [info] Extension signature verification is not done: ms-toolsai.jupyter-keymap
+2025-05-05 20:09:44.527 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/ms-toolsai.jupyter-keymap-1.1.2-universal: ms-toolsai.jupyter-keymap
+2025-05-05 20:09:44.539 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/ms-toolsai.jupyter-keymap-1.1.2-universal
+2025-05-05 20:09:44.649 [error] Could not load vsce-sign module Cannot find package '@vscode/vsce-sign' imported from /google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js
+2025-05-05 20:09:44.649 [info] Extension signature verification is not done: ms-toolsai.jupyter-renderers
+2025-05-05 20:09:44.649 [error] Could not load vsce-sign module Cannot find package '@vscode/vsce-sign' imported from /google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js
+2025-05-05 20:09:44.650 [info] Extension signature verification is not done: ms-toolsai.vscode-jupyter-slideshow
+2025-05-05 20:09:44.659 [error] Could not load vsce-sign module Cannot find package '@vscode/vsce-sign' imported from /google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js
+2025-05-05 20:09:44.660 [info] Extension signature verification is not done: ms-toolsai.vscode-jupyter-cell-tags
+2025-05-05 20:09:44.792 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/ms-toolsai.vscode-jupyter-slideshow-0.1.6-universal: ms-toolsai.vscode-jupyter-slideshow
+2025-05-05 20:09:44.802 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/ms-toolsai.vscode-jupyter-slideshow-0.1.6-universal
+2025-05-05 20:09:44.818 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/ms-toolsai.vscode-jupyter-cell-tags-0.1.9-universal: ms-toolsai.vscode-jupyter-cell-tags
+2025-05-05 20:09:44.834 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/ms-toolsai.vscode-jupyter-cell-tags-0.1.9-universal
+2025-05-05 20:09:45.058 [error] Could not load vsce-sign module Cannot find package '@vscode/vsce-sign' imported from /google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js
+2025-05-05 20:09:45.058 [info] Extension signature verification is not done: ms-toolsai.jupyter
+2025-05-05 20:09:45.169 [error] Could not load vsce-sign module Cannot find package '@vscode/vsce-sign' imported from /google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js
+2025-05-05 20:09:45.169 [info] Extension signature verification is not done: github.vscode-pull-request-github
+2025-05-05 20:09:45.348 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/github.vscode-pull-request-github-0.98.0-universal: github.vscode-pull-request-github
+2025-05-05 20:09:45.360 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/github.vscode-pull-request-github-0.98.0-universal
+2025-05-05 20:09:45.417 [info] Extension installed successfully: github.vscode-pull-request-github file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-05-05 20:09:45.437 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/ms-toolsai.jupyter-renderers-1.0.19-universal: ms-toolsai.jupyter-renderers
+2025-05-05 20:09:45.444 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/ms-toolsai.jupyter-renderers-1.0.19-universal
+2025-05-05 20:09:46.226 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/ms-toolsai.jupyter-2024.9.1-universal: ms-toolsai.jupyter
+2025-05-05 20:09:46.237 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/ms-toolsai.jupyter-2024.9.1-universal
+2025-05-05 20:09:46.288 [info] Extension installed successfully: ms-toolsai.jupyter-keymap file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-05-05 20:09:46.288 [info] Extension installed successfully: ms-toolsai.vscode-jupyter-slideshow file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-05-05 20:09:46.288 [info] Extension installed successfully: ms-toolsai.vscode-jupyter-cell-tags file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-05-05 20:09:46.288 [info] Extension installed successfully: ms-toolsai.jupyter-renderers file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-05-05 20:09:46.288 [info] Extension installed successfully: ms-toolsai.jupyter file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-05-05 20:09:56.423 [info] Getting Manifest... anysphere.pyright
+2025-05-05 20:09:56.840 [info] Installing extension: anysphere.pyright {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"installOnlyNewlyAddedFromExtensionPack":true,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.94.2-cde","date":"2025-04-25T07:11:53.328Z"}}
+2025-05-05 20:09:58.377 [info] Getting Manifest... eamodio.gitlens
+2025-05-05 20:09:58.458 [error] Could not load vsce-sign module Cannot find package '@vscode/vsce-sign' imported from /google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js
+2025-05-05 20:09:58.458 [info] Extension signature verification is not done: anysphere.pyright
+2025-05-05 20:09:58.684 [info] Installing extension: eamodio.gitlens {"isMachineScoped":false,"installPreReleaseVersion":true,"pinned":false,"installOnlyNewlyAddedFromExtensionPack":true,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.94.2-cde","date":"2025-04-25T07:11:53.328Z"}}
+2025-05-05 20:09:59.805 [info] Getting Manifest... esbenp.prettier-vscode
+2025-05-05 20:09:59.908 [error] Could not load vsce-sign module Cannot find package '@vscode/vsce-sign' imported from /google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js
+2025-05-05 20:09:59.908 [info] Extension signature verification is not done: eamodio.gitlens
+2025-05-05 20:10:00.124 [info] Installing extension: esbenp.prettier-vscode {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"installOnlyNewlyAddedFromExtensionPack":true,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.94.2-cde","date":"2025-04-25T07:11:53.328Z"}}
+2025-05-05 20:10:01.069 [error] Could not load vsce-sign module Cannot find package '@vscode/vsce-sign' imported from /google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js
+2025-05-05 20:10:01.069 [info] Extension signature verification is not done: esbenp.prettier-vscode
+2025-05-05 20:10:01.532 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/eamodio.gitlens-2025.5.502-universal: eamodio.gitlens
+2025-05-05 20:10:01.596 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/eamodio.gitlens-2025.5.502-universal
+2025-05-05 20:10:01.705 [info] Extension installed successfully: eamodio.gitlens file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-05-05 20:10:01.763 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/esbenp.prettier-vscode-11.0.0-universal: esbenp.prettier-vscode
+2025-05-05 20:10:01.774 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/esbenp.prettier-vscode-11.0.0-universal
+2025-05-05 20:10:01.824 [info] Extension installed successfully: esbenp.prettier-vscode file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-05-05 20:10:03.128 [info] Getting Manifest... dbaeumer.vscode-eslint
+2025-05-05 20:10:03.511 [info] Installing extension: dbaeumer.vscode-eslint {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"installOnlyNewlyAddedFromExtensionPack":true,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.94.2-cde","date":"2025-04-25T07:11:53.328Z"}}
+2025-05-05 20:10:04.321 [error] Could not load vsce-sign module Cannot find package '@vscode/vsce-sign' imported from /google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js
+2025-05-05 20:10:04.321 [info] Extension signature verification is not done: dbaeumer.vscode-eslint
+2025-05-05 20:10:04.366 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/dbaeumer.vscode-eslint-3.0.10-universal: dbaeumer.vscode-eslint
+2025-05-05 20:10:04.375 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/dbaeumer.vscode-eslint-3.0.10-universal
+2025-05-05 20:10:04.414 [info] Extension installed successfully: dbaeumer.vscode-eslint file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-05-05 20:10:05.398 [info] Getting Manifest... ms-azuretools.vscode-docker
+2025-05-05 20:10:05.852 [info] Getting Manifest... rust-lang.rust-analyzer
+2025-05-05 20:10:05.872 [info] Installing extension: ms-azuretools.vscode-docker {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"installOnlyNewlyAddedFromExtensionPack":true,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.94.2-cde","date":"2025-04-25T07:11:53.328Z"}}
+2025-05-05 20:10:05.874 [info] Getting Manifest... redhat.vscode-yaml
+2025-05-05 20:10:05.982 [info] Installing extension: rust-lang.rust-analyzer {"isMachineScoped":false,"installPreReleaseVersion":true,"pinned":false,"installOnlyNewlyAddedFromExtensionPack":true,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.94.2-cde","date":"2025-04-25T07:11:53.328Z"}}
+2025-05-05 20:10:06.169 [info] Installing extension: redhat.vscode-yaml {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"installOnlyNewlyAddedFromExtensionPack":true,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.94.2-cde","date":"2025-04-25T07:11:53.328Z"}}
+2025-05-05 20:10:06.562 [info] Getting Manifest... vscjava.vscode-java-pack
+2025-05-05 20:10:06.853 [info] Installing extension: vscjava.vscode-java-pack {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"installOnlyNewlyAddedFromExtensionPack":true,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.94.2-cde","date":"2025-04-25T07:11:53.328Z"}}
+2025-05-05 20:10:07.061 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/anysphere.pyright-1.1.327-universal: anysphere.pyright
+2025-05-05 20:10:07.070 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/anysphere.pyright-1.1.327-universal
+2025-05-05 20:10:07.108 [info] Extension installed successfully: anysphere.pyright file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-05-05 20:10:07.113 [error] Could not load vsce-sign module Cannot find package '@vscode/vsce-sign' imported from /google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js
+2025-05-05 20:10:07.113 [info] Extension signature verification is not done: redhat.vscode-yaml
+2025-05-05 20:10:07.203 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/redhat.vscode-yaml-1.18.0-universal: redhat.vscode-yaml
+2025-05-05 20:10:07.210 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/redhat.vscode-yaml-1.18.0-universal
+2025-05-05 20:10:07.242 [info] Extension installed successfully: redhat.vscode-yaml file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-05-05 20:10:07.323 [error] Could not load vsce-sign module Cannot find package '@vscode/vsce-sign' imported from /google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js
+2025-05-05 20:10:07.324 [info] Extension signature verification is not done: ms-azuretools.vscode-docker
+2025-05-05 20:10:07.343 [error] Could not load vsce-sign module Cannot find package '@vscode/vsce-sign' imported from /google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js
+2025-05-05 20:10:07.343 [info] Extension signature verification is not done: rust-lang.rust-analyzer
+2025-05-05 20:10:07.455 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/ms-azuretools.vscode-docker-1.29.6-universal: ms-azuretools.vscode-docker
+2025-05-05 20:10:07.464 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/ms-azuretools.vscode-docker-1.29.6-universal
+2025-05-05 20:10:07.512 [info] Extension installed successfully: ms-azuretools.vscode-docker file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-05-05 20:10:07.986 [info] Getting Manifest... vscjava.vscode-java-debug
+2025-05-05 20:10:08.105 [info] Getting Manifest... vscjava.vscode-gradle
+2025-05-05 20:10:08.182 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/rust-lang.rust-analyzer-0.4.2448-linux-x64: rust-lang.rust-analyzer
+2025-05-05 20:10:08.193 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/rust-lang.rust-analyzer-0.4.2448-linux-x64
+2025-05-05 20:10:08.230 [info] Extension installed successfully: rust-lang.rust-analyzer file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-05-05 20:10:08.397 [info] Getting Manifest... vscjava.vscode-java-dependency
+2025-05-05 20:10:08.655 [info] Getting Manifest... pkief.material-icon-theme
+2025-05-05 20:10:08.687 [info] Getting Manifest... redhat.java
+2025-05-05 20:10:08.950 [info] Installing extension: pkief.material-icon-theme {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"installOnlyNewlyAddedFromExtensionPack":true,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.94.2-cde","date":"2025-04-25T07:11:53.328Z"}}
+2025-05-05 20:10:09.018 [info] Getting Manifest... vscjava.vscode-java-test
+2025-05-05 20:10:09.398 [info] Getting Manifest... vscjava.vscode-maven
+2025-05-05 20:10:09.762 [info] Installing extension: vscjava.vscode-gradle {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"installOnlyNewlyAddedFromExtensionPack":true,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.94.2-cde","date":"2025-04-25T07:11:53.328Z"},"context":{"dependecyOrPackExtensionInstall":true}}
+2025-05-05 20:10:09.807 [error] Could not load vsce-sign module Cannot find package '@vscode/vsce-sign' imported from /google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js
+2025-05-05 20:10:09.807 [info] Extension signature verification is not done: pkief.material-icon-theme
+2025-05-05 20:10:09.943 [info] Getting Manifest... angular.ng-template
+2025-05-05 20:10:10.237 [info] Installing extension: angular.ng-template {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"installOnlyNewlyAddedFromExtensionPack":true,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.94.2-cde","date":"2025-04-25T07:11:53.328Z"}}
+2025-05-05 20:10:10.757 [error] Could not load vsce-sign module Cannot find package '@vscode/vsce-sign' imported from /google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js
+2025-05-05 20:10:10.757 [info] Extension signature verification is not done: vscjava.vscode-java-pack
+2025-05-05 20:10:11.060 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/vscjava.vscode-java-pack-0.29.0-universal: vscjava.vscode-java-pack
+2025-05-05 20:10:11.073 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/vscjava.vscode-java-pack-0.29.0-universal
+2025-05-05 20:10:11.583 [error] Could not load vsce-sign module Cannot find package '@vscode/vsce-sign' imported from /google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js
+2025-05-05 20:10:11.584 [info] Extension signature verification is not done: angular.ng-template
+2025-05-05 20:10:11.791 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/pkief.material-icon-theme-5.22.0-universal: pkief.material-icon-theme
+2025-05-05 20:10:11.802 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/pkief.material-icon-theme-5.22.0-universal
+2025-05-05 20:10:11.891 [info] Extension installed successfully: pkief.material-icon-theme file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-05-05 20:10:11.925 [error] Could not load vsce-sign module Cannot find package '@vscode/vsce-sign' imported from /google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js
+2025-05-05 20:10:11.925 [info] Extension signature verification is not done: vscjava.vscode-gradle
+2025-05-05 20:10:13.285 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/vscjava.vscode-gradle-3.15.0-universal: vscjava.vscode-gradle
+2025-05-05 20:10:13.310 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/vscjava.vscode-gradle-3.15.0-universal
+2025-05-05 20:10:13.410 [info] Extension installed successfully: vscjava.vscode-java-pack file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-05-05 20:10:13.410 [info] Extension installed successfully: vscjava.vscode-gradle file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-05-05 20:10:13.792 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/angular.ng-template-19.2.4-universal: angular.ng-template
+2025-05-05 20:10:13.800 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/angular.ng-template-19.2.4-universal
+2025-05-05 20:10:13.874 [info] Extension installed successfully: angular.ng-template file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-05-05 20:10:19.911 [info] Getting Manifest... rangav.vscode-thunder-client
+2025-05-05 20:10:20.292 [info] Installing extension: rangav.vscode-thunder-client {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"installOnlyNewlyAddedFromExtensionPack":true,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.94.2-cde","date":"2025-04-25T07:11:53.328Z"}}
+2025-05-05 20:10:21.363 [error] Could not load vsce-sign module Cannot find package '@vscode/vsce-sign' imported from /google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js
+2025-05-05 20:10:21.364 [info] Extension signature verification is not done: rangav.vscode-thunder-client
+2025-05-05 20:10:21.505 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/rangav.vscode-thunder-client-2.34.3-universal: rangav.vscode-thunder-client
+2025-05-05 20:10:21.522 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/rangav.vscode-thunder-client-2.34.3-universal
+2025-05-05 20:10:21.579 [info] Extension installed successfully: rangav.vscode-thunder-client file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-05-05 20:10:25.999 [info] [127.0.0.1][faea6589][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-05-05 20:10:29.849 [info] [127.0.0.1][f09b6b31][ManagementConnection] New connection established.
+2025-05-05 20:10:29.851 [info] [127.0.0.1][a535028c][ExtensionHostConnection] New connection established.
+2025-05-05 20:10:29.858 [info] [127.0.0.1][a535028c][ExtensionHostConnection] <1721> Launched Extension Host Process.
+2025-05-05 20:11:16.651 [info] [127.0.0.1][f09b6b31][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-05-05 20:15:30.178 [info] [127.0.0.1][3bde4680][ExtensionHostConnection] <1267> Extension Host Process exited with code: 0, signal: null.

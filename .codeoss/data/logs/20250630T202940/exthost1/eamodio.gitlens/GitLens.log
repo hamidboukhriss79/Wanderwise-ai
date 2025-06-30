@@ -1,0 +1,9 @@
+2025-06-30 20:31:19.969 [info] GitLens (pre-release) v2025.6.1805 activating in Code OSS for Cloud Shell (1.99.3-cde) on the web; language='en', logLevel='warn', defaultDateLocale='null' (someValue.machineId|someValue.sessionId)
+To enable debug logging, set `"gitlens.outputLevel": "debug"` or run "GitLens: Enable Debug Logging" from the Command Palette
+
+2025-06-30 20:31:20.116 [info] [2025-06-30 20:31:19.997] Warning(/usr/bin/git -c core.quotepath=false -c color.ui=false rev-list --max-parents=0 HEAD --): fatal: bad revision 'HEAD'
+
+
+2025-06-30 20:31:21.152 [info] [2025-06-30 20:31:20.941] Function.e
+EntryNotFound (FileSystemError): Error: ENOENT: no such file or directory, open '/home/hamidboukhriss79/.local/share/gk/repoMapping.json'
+

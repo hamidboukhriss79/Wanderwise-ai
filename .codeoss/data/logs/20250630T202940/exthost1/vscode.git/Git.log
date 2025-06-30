@@ -1,0 +1,38 @@
+2025-06-30 20:31:06.636 [info] [main] Log level: Info
+2025-06-30 20:31:06.636 [info] [main] Validating found git in: "git"
+2025-06-30 20:31:06.636 [info] [main] Using git "2.43.0" from "git"
+2025-06-30 20:31:06.636 [info] [Model][doInitialScan] Initial repository scan started
+2025-06-30 20:31:06.636 [info] > git rev-parse --show-toplevel [6ms]
+2025-06-30 20:31:06.636 [info] > git rev-parse --git-dir --git-common-dir [9ms]
+2025-06-30 20:31:06.636 [info] [Model][openRepository] Opened repository: /home/hamidboukhriss79
+2025-06-30 20:31:06.636 [info] > git config --get commit.template [12ms]
+2025-06-30 20:31:06.646 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [4ms]
+2025-06-30 20:31:06.646 [warning] [Git][getBranch] No such branch: main
+2025-06-30 20:31:06.658 [info] > git rev-parse --show-toplevel [14ms]
+2025-06-30 20:31:06.675 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [21ms]
+2025-06-30 20:31:06.683 [info] > git rev-parse --show-toplevel [8ms]
+2025-06-30 20:31:06.689 [info] > git rev-parse --show-toplevel [1ms]
+2025-06-30 20:31:06.694 [info] > git rev-parse --show-toplevel [2ms]
+2025-06-30 20:31:06.699 [info] > git rev-parse --show-toplevel [2ms]
+2025-06-30 20:31:06.704 [info] > git rev-parse --show-toplevel [2ms]
+2025-06-30 20:31:06.709 [info] > git rev-parse --show-toplevel [2ms]
+2025-06-30 20:31:06.714 [info] > git rev-parse --show-toplevel [2ms]
+2025-06-30 20:31:06.715 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-06-30 20:31:06.833 [info] > git status -z -uall [183ms] (cancelled)
+2025-06-30 20:31:06.842 [info] > git check-ignore -v -z --stdin [10ms]
+2025-06-30 20:31:08.997 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1935ms]
+2025-06-30 20:31:08.997 [warning] [Git][getBranch] No such branch: main
+2025-06-30 20:31:08.998 [error] [GitHistoryProvider][resolveHEADMergeBase] Failed to resolve merge base for main: Error: No such branch: main.
+2025-06-30 20:31:09.040 [info] > git config --get commit.template [44ms]
+2025-06-30 20:31:09.041 [info] > git check-ignore -v -z --stdin [38ms]
+2025-06-30 20:31:09.050 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2025-06-30 20:31:09.050 [warning] [Git][getBranch] No such branch: main
+2025-06-30 20:31:09.062 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-06-30 20:31:09.236 [info] > git status -z -uall [180ms] (cancelled)
+2025-06-30 20:31:09.244 [info] > git check-ignore -v -z --stdin [9ms]
+2025-06-30 20:31:21.062 [info] > git config --get --local branch.main.github-pr-owner-number [7ms]
+2025-06-30 20:31:21.062 [warning] [Git][config] git config failed: Failed to execute git
+2025-06-30 20:31:21.074 [info] > git config --get --local branch.main.remote [2ms]
+2025-06-30 20:31:21.074 [warning] [Git][config] git config failed: Failed to execute git
+2025-06-30 20:31:21.086 [info] > git config --get --local branch.main.merge [3ms]
+2025-06-30 20:31:21.087 [warning] [Git][config] git config failed: Failed to execute git

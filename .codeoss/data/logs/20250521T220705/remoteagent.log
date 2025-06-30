@@ -1,0 +1,25 @@
+2025-05-21 22:07:05.556 [info] 
+
+
+
+
+2025-05-21 22:07:05.612 [info] Extension host agent started.
+2025-05-21 22:07:06.025 [info] Deleted uninstalled extension from disk eamodio.gitlens /home/hamidboukhriss79/.codeoss/extensions/eamodio.gitlens-2025.5.2017-universal
+2025-05-21 22:07:06.026 [info] Deleted uninstalled extension from disk rangav.vscode-thunder-client /home/hamidboukhriss79/.codeoss/extensions/rangav.vscode-thunder-client-2.34.4-universal
+2025-05-21 22:07:06.026 [info] Deleted uninstalled extension from disk rust-lang.rust-analyzer /home/hamidboukhriss79/.codeoss/extensions/rust-lang.rust-analyzer-0.4.2467-linux-x64
+2025-05-21 22:07:09.308 [info] [127.0.0.1][4ada691c][ManagementConnection] New connection established.
+2025-05-21 22:07:09.310 [info] [127.0.0.1][0e73749d][ExtensionHostConnection] New connection established.
+2025-05-21 22:07:10.126 [info] [127.0.0.1][0e73749d][ExtensionHostConnection] <1256> Launched Extension Host Process.
+2025-05-21 22:10:40.885 [info] [127.0.0.1][4ada691c][ManagementConnection] The client has reconnected.
+2025-05-21 22:10:40.963 [info] [127.0.0.1][0e73749d][ExtensionHostConnection] The client has reconnected.
+2025-05-21 22:13:35.529 [info] [127.0.0.1][4ada691c][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-05-21 22:22:00.347 [info] [127.0.0.1][4ada691c][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-05-21 22:22:00.347 [info] [127.0.0.1][0e73749d][ExtensionHostConnection] The client has reconnected.
+2025-05-21 22:22:00.412 [info] [127.0.0.1][4ada691c][ManagementConnection] The client has reconnected.
+2025-05-21 22:27:45.894 [info] [127.0.0.1][0e73749d][ExtensionHostConnection] The client has reconnected.
+2025-05-21 22:27:46.036 [info] [127.0.0.1][4ada691c][ManagementConnection] The client has reconnected.
+2025-05-21 22:30:04.124 [info] [127.0.0.1][4ada691c][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-05-21 22:32:02.329 [info] [127.0.0.1][4ada691c][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-05-21 22:32:02.330 [info] [127.0.0.1][4ada691c][ManagementConnection] The client has reconnected.
+2025-05-21 22:32:02.407 [info] [127.0.0.1][0e73749d][ExtensionHostConnection] The client has reconnected.
+2025-05-21 22:32:34.265 [info] [127.0.0.1][4ada691c][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...

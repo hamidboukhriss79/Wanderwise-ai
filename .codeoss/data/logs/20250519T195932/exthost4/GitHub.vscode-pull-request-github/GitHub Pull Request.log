@@ -1,0 +1,6 @@
+2025-05-19 20:39:34.685 [warning] /home/hamidboukhriss79/.ssh/config: ENOENT: no such file or directory, open '/home/hamidboukhriss79/.ssh/config'
+2025-05-19 20:39:34.685 [info] Activation> Extension version: 0.98.0
+2025-05-19 20:39:38.645 [info] Looking for git repository
+2025-05-19 20:39:38.645 [info] Found 0 repositories during activation
+2025-05-19 20:39:38.645 [info] Git repository found, initializing review manager and pr tree view.
+2025-05-19 20:39:38.646 [info] Registering git provider

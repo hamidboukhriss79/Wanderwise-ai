@@ -1,0 +1,13 @@
+2025-06-30 20:31:17.169 [warning] /home/hamidboukhriss79/.ssh/config: ENOENT: no such file or directory, open '/home/hamidboukhriss79/.ssh/config'
+2025-06-30 20:31:17.169 [info] [Activation] Extension version: 0.108.0
+2025-06-30 20:31:20.957 [info] [Activation] Looking for git repository
+2025-06-30 20:31:20.957 [info] [Activation] Found 0 repositories during activation
+2025-06-30 20:31:20.957 [info] [Activation] Git repository found, initializing review manager and pr tree view.
+2025-06-30 20:31:20.966 [info] [GitAPI] Registering git provider
+2025-06-30 20:31:20.966 [info] [Review+0] Validate state in progress
+2025-06-30 20:31:20.966 [info] [Review+0] Validating state...
+2025-06-30 20:31:21.041 [info] [FolderRepositoryManager+0] Found GitHub remote for folder /home/hamidboukhriss79
+2025-06-30 20:31:21.044 [info] [FolderRepositoryManager+0] Trying to use globalState for assignableUsers.
+2025-06-30 20:31:21.072 [info] [Review+0] No matching pull request metadata found locally for current branch main
+2025-06-30 20:31:21.088 [info] [Review+0] No matching pull request metadata found on GitHub for current branch main
+2025-06-30 20:31:21.171 [info] [FolderRepositoryManager+0] GlobalState does not exist for assignableUsers.

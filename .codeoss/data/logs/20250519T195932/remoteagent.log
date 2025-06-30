@@ -1,0 +1,97 @@
+2025-05-19 19:59:32.348 [info] 
+
+
+
+
+2025-05-19 19:59:32.369 [info] Extension host agent started.
+2025-05-19 19:59:32.843 [info] Deleted uninstalled extension from disk eamodio.gitlens /home/hamidboukhriss79/.codeoss/extensions/eamodio.gitlens-2025.5.502-universal
+2025-05-19 19:59:32.846 [info] Deleted uninstalled extension from disk rangav.vscode-thunder-client /home/hamidboukhriss79/.codeoss/extensions/rangav.vscode-thunder-client-2.34.3-universal
+2025-05-19 19:59:32.848 [info] Deleted uninstalled extension from disk rust-lang.rust-analyzer /home/hamidboukhriss79/.codeoss/extensions/rust-lang.rust-analyzer-0.4.2448-linux-x64
+2025-05-19 19:59:32.854 [info] Deleted uninstalled extension from disk angular.ng-template /home/hamidboukhriss79/.codeoss/extensions/angular.ng-template-19.2.4-universal
+2025-05-19 19:59:33.925 [error] EntryNotFound (FileSystemError): Error: ENOENT: no such file or directory, stat '/home/hamidboukhriss79/.codeoss/extensions/angular.ng-template-19.2.4-universal.-22c4002f.vsctmp'
+    at l9.create (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js:48:71425)
+    at Ii (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js:48:71532)
+    at Aa.ib (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js:66:21556)
+    at Aa.stat (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js:66:14875)
+    at async Gc.stat (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js:63:13227)
+    at async qc.yb (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js:54:17989)
+2025-05-19 19:59:36.796 [info] [127.0.0.1][ac948f12][ManagementConnection] New connection established.
+2025-05-19 19:59:36.798 [info] [127.0.0.1][06c5a137][ExtensionHostConnection] New connection established.
+2025-05-19 19:59:37.658 [info] [127.0.0.1][06c5a137][ExtensionHostConnection] <1253> Launched Extension Host Process.
+2025-05-19 19:59:46.410 [info] Getting Manifest... eamodio.gitlens
+2025-05-19 19:59:46.411 [info] Getting Manifest... pkief.material-icon-theme
+2025-05-19 19:59:46.412 [info] Getting Manifest... rust-lang.rust-analyzer
+2025-05-19 19:59:46.925 [info] Installing extension: pkief.material-icon-theme {"productVersion":{"version":"1.94.2-cde","date":"2025-05-11T07:13:06.990Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"installOnlyNewlyAddedFromExtensionPack":true,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"}}
+2025-05-19 19:59:47.035 [info] Installing extension: rust-lang.rust-analyzer {"installPreReleaseVersion":true,"productVersion":{"version":"1.94.2-cde","date":"2025-05-11T07:13:06.990Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"installOnlyNewlyAddedFromExtensionPack":true,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"}}
+2025-05-19 19:59:47.251 [info] Installing extension: eamodio.gitlens {"installPreReleaseVersion":true,"productVersion":{"version":"1.94.2-cde","date":"2025-05-11T07:13:06.990Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"installOnlyNewlyAddedFromExtensionPack":true,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"}}
+2025-05-19 19:59:48.058 [error] Could not load vsce-sign module Cannot find package '@vscode/vsce-sign' imported from /google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js
+2025-05-19 19:59:48.058 [info] Extension signature verification is not done: pkief.material-icon-theme
+2025-05-19 19:59:48.614 [error] Could not load vsce-sign module Cannot find package '@vscode/vsce-sign' imported from /google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js
+2025-05-19 19:59:48.615 [info] Extension signature verification is not done: eamodio.gitlens
+2025-05-19 19:59:48.677 [error] Could not load vsce-sign module Cannot find package '@vscode/vsce-sign' imported from /google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js
+2025-05-19 19:59:48.677 [info] Extension signature verification is not done: rust-lang.rust-analyzer
+2025-05-19 19:59:49.965 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/eamodio.gitlens-2025.5.1705-universal: eamodio.gitlens
+2025-05-19 19:59:50.014 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/eamodio.gitlens-2025.5.1705-universal
+2025-05-19 19:59:50.116 [info] Marked extension as uninstalled eamodio.gitlens-2025.5.1202-universal
+2025-05-19 19:59:50.147 [info] Extension installed successfully: eamodio.gitlens file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-05-19 19:59:50.595 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/rust-lang.rust-analyzer-0.4.2465-linux-x64: rust-lang.rust-analyzer
+2025-05-19 19:59:50.608 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/rust-lang.rust-analyzer-0.4.2465-linux-x64
+2025-05-19 19:59:50.651 [info] Marked extension as uninstalled rust-lang.rust-analyzer-0.4.2456-linux-x64
+2025-05-19 19:59:50.664 [info] Extension installed successfully: rust-lang.rust-analyzer file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-05-19 19:59:50.736 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/pkief.material-icon-theme-5.23.0-universal: pkief.material-icon-theme
+2025-05-19 19:59:50.742 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/pkief.material-icon-theme-5.23.0-universal
+2025-05-19 19:59:50.794 [info] Marked extension as uninstalled pkief.material-icon-theme-5.22.0-universal
+2025-05-19 19:59:50.797 [info] Extension installed successfully: pkief.material-icon-theme file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-05-19 20:04:09.405 [info] [127.0.0.1][ac948f12][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-05-19 20:06:22.805 [info] [127.0.0.1][ac948f12][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-05-19 20:06:22.807 [info] [127.0.0.1][06c5a137][ExtensionHostConnection] The client has reconnected.
+2025-05-19 20:06:22.858 [info] [127.0.0.1][ac948f12][ManagementConnection] The client has reconnected.
+2025-05-19 20:07:41.572 [info] [127.0.0.1][ac948f12][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-05-19 20:07:45.427 [info] [127.0.0.1][f95c61bd][ManagementConnection] New connection established.
+2025-05-19 20:07:45.464 [info] [127.0.0.1][05ef7da7][ExtensionHostConnection] New connection established.
+2025-05-19 20:07:45.470 [info] [127.0.0.1][05ef7da7][ExtensionHostConnection] <1370> Launched Extension Host Process.
+2025-05-19 20:09:09.195 [info] [127.0.0.1][f95c61bd][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-05-19 20:09:48.856 [info] [127.0.0.1][f95c61bd][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-05-19 20:09:48.857 [info] [127.0.0.1][05ef7da7][ExtensionHostConnection] The client has reconnected.
+2025-05-19 20:09:48.899 [info] [127.0.0.1][f95c61bd][ManagementConnection] The client has reconnected.
+2025-05-19 20:12:45.796 [info] [127.0.0.1][06c5a137][ExtensionHostConnection] <1253> Extension Host Process exited with code: 0, signal: null.
+2025-05-19 20:13:00.086 [info] [127.0.0.1][f95c61bd][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-05-19 20:30:31.098 [info] [127.0.0.1][65b0bf85][ManagementConnection] New connection established.
+2025-05-19 20:30:31.169 [info] [127.0.0.1][7d744d73][ExtensionHostConnection] New connection established.
+2025-05-19 20:30:31.176 [info] [127.0.0.1][7d744d73][ExtensionHostConnection] <1489> Launched Extension Host Process.
+2025-05-19 20:35:31.549 [info] [127.0.0.1][05ef7da7][ExtensionHostConnection] <1370> Extension Host Process exited with code: 0, signal: null.
+2025-05-19 20:36:20.636 [info] [127.0.0.1][65b0bf85][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-05-19 20:39:27.658 [info] [127.0.0.1][248f16a3][ManagementConnection] New connection established.
+2025-05-19 20:39:27.696 [info] [127.0.0.1][7fbf26c8][ExtensionHostConnection] New connection established.
+2025-05-19 20:39:27.702 [info] [127.0.0.1][7fbf26c8][ExtensionHostConnection] <1598> Launched Extension Host Process.
+2025-05-19 20:44:28.085 [info] [127.0.0.1][7d744d73][ExtensionHostConnection] <1489> Extension Host Process exited with code: 0, signal: null.
+2025-05-19 20:46:29.449 [info] [127.0.0.1][248f16a3][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-05-19 20:46:56.102 [info] [127.0.0.1][248f16a3][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-05-19 20:46:56.104 [info] [127.0.0.1][248f16a3][ManagementConnection] The client has reconnected.
+2025-05-19 20:46:56.167 [info] [127.0.0.1][7fbf26c8][ExtensionHostConnection] The client has reconnected.
+2025-05-19 20:47:44.918 [info] [127.0.0.1][7fbf26c8][ExtensionHostConnection] The client has reconnected.
+2025-05-19 20:47:44.933 [info] [127.0.0.1][248f16a3][ManagementConnection] The client has reconnected.
+2025-05-19 20:49:22.794 [info] [127.0.0.1][248f16a3][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-05-19 20:49:28.002 [info] [127.0.0.1][5781cfb6][ManagementConnection] New connection established.
+2025-05-19 20:49:28.170 [info] [127.0.0.1][21cbbc57][ExtensionHostConnection] New connection established.
+2025-05-19 20:49:28.176 [info] [127.0.0.1][21cbbc57][ExtensionHostConnection] <1741> Launched Extension Host Process.
+2025-05-19 20:49:59.961 [info] [127.0.0.1][5781cfb6][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-05-19 20:50:06.527 [info] [127.0.0.1][5781cfb6][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-05-19 20:50:06.528 [info] [127.0.0.1][5781cfb6][ManagementConnection] The client has reconnected.
+2025-05-19 20:50:06.609 [info] [127.0.0.1][21cbbc57][ExtensionHostConnection] The client has reconnected.
+2025-05-19 20:50:07.456 [error] Error: Unexpected SIGPIPE
+    at process.<anonymous> (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js:189:5899)
+    at process.emit (node:events:531:35)
+2025-05-19 20:50:07.457 [info] [127.0.0.1][5781cfb6][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-05-19 20:54:28.389 [info] [127.0.0.1][7fbf26c8][ExtensionHostConnection] <1598> Extension Host Process exited with code: 0, signal: null.
+2025-05-19 21:16:07.856 [info] [127.0.0.1][5781cfb6][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-05-19 21:16:07.858 [info] [127.0.0.1][b2f87d48][ManagementConnection] New connection established.
+2025-05-19 21:16:07.866 [info] [127.0.0.1][711becad][ExtensionHostConnection] New connection established.
+2025-05-19 21:16:07.873 [info] [127.0.0.1][711becad][ExtensionHostConnection] <2646> Launched Extension Host Process.
+2025-05-19 21:21:08.034 [info] [127.0.0.1][5781cfb6][ManagementConnection] The reconnection short grace time of 5m has expired, so the connection will be disposed.
+2025-05-19 21:21:08.101 [info] [127.0.0.1][21cbbc57][ExtensionHostConnection] <1741> Extension Host Process exited with code: 0, signal: null.
+2025-05-19 21:23:26.079 [info] [127.0.0.1][b2f87d48][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-05-19 21:25:58.165 [info] [127.0.0.1][b2f87d48][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-05-19 21:25:58.166 [info] [127.0.0.1][711becad][ExtensionHostConnection] The client has reconnected.
+2025-05-19 21:25:58.233 [info] [127.0.0.1][b2f87d48][ManagementConnection] The client has reconnected.
+2025-05-19 21:45:04.349 [info] [127.0.0.1][b2f87d48][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...

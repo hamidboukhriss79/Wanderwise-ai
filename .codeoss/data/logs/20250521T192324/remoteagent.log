@@ -1,0 +1,44 @@
+2025-05-21 19:23:24.761 [info] 
+
+
+
+
+2025-05-21 19:23:24.784 [info] Extension host agent started.
+2025-05-21 19:23:25.140 [info] Deleted uninstalled extension from disk eamodio.gitlens /home/hamidboukhriss79/.codeoss/extensions/eamodio.gitlens-2025.5.2005-universal
+2025-05-21 19:23:25.140 [info] Deleted uninstalled extension from disk eamodio.gitlens /home/hamidboukhriss79/.codeoss/extensions/eamodio.gitlens-2025.5.1705-universal
+2025-05-21 19:23:25.159 [info] Deleted uninstalled extension from disk rust-lang.rust-analyzer /home/hamidboukhriss79/.codeoss/extensions/rust-lang.rust-analyzer-0.4.2465-linux-x64
+2025-05-21 19:23:28.886 [info] [127.0.0.1][83f6e088][ManagementConnection] New connection established.
+2025-05-21 19:23:28.919 [info] [127.0.0.1][411bd178][ExtensionHostConnection] New connection established.
+2025-05-21 19:23:29.889 [info] [127.0.0.1][411bd178][ExtensionHostConnection] <1253> Launched Extension Host Process.
+2025-05-21 19:23:38.023 [info] Getting Manifest... eamodio.gitlens
+2025-05-21 19:23:38.024 [info] Getting Manifest... rangav.vscode-thunder-client
+2025-05-21 19:23:38.025 [info] Getting Manifest... rust-lang.rust-analyzer
+2025-05-21 19:23:38.651 [info] Installing extension: rangav.vscode-thunder-client {"productVersion":{"version":"1.94.2-cde","date":"2025-05-18T07:11:45.610Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"installOnlyNewlyAddedFromExtensionPack":true,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"}}
+2025-05-21 19:23:38.775 [info] Installing extension: rust-lang.rust-analyzer {"installPreReleaseVersion":true,"productVersion":{"version":"1.94.2-cde","date":"2025-05-18T07:11:45.610Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"installOnlyNewlyAddedFromExtensionPack":true,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"}}
+2025-05-21 19:23:38.883 [info] Installing extension: eamodio.gitlens {"installPreReleaseVersion":true,"productVersion":{"version":"1.94.2-cde","date":"2025-05-18T07:11:45.610Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"installOnlyNewlyAddedFromExtensionPack":true,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"}}
+2025-05-21 19:23:39.805 [error] Could not load vsce-sign module Cannot find package '@vscode/vsce-sign' imported from /google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js
+2025-05-21 19:23:39.806 [info] Extension signature verification is not done: rangav.vscode-thunder-client
+2025-05-21 19:23:40.218 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/rangav.vscode-thunder-client-2.35.0-universal: rangav.vscode-thunder-client
+2025-05-21 19:23:40.225 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/rangav.vscode-thunder-client-2.35.0-universal
+2025-05-21 19:23:40.234 [error] Could not load vsce-sign module Cannot find package '@vscode/vsce-sign' imported from /google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js
+2025-05-21 19:23:40.234 [info] Extension signature verification is not done: eamodio.gitlens
+2025-05-21 19:23:40.276 [info] Marked extension as uninstalled rangav.vscode-thunder-client-2.34.4-universal
+2025-05-21 19:23:40.322 [info] Extension installed successfully: rangav.vscode-thunder-client file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-05-21 19:23:40.551 [error] Could not load vsce-sign module Cannot find package '@vscode/vsce-sign' imported from /google/devshell/editor/code-oss-for-cloud-shell/out/vs/server/node/server.main.js
+2025-05-21 19:23:40.551 [info] Extension signature verification is not done: rust-lang.rust-analyzer
+2025-05-21 19:23:41.041 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/eamodio.gitlens-2025.5.2105-universal: eamodio.gitlens
+2025-05-21 19:23:41.072 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/eamodio.gitlens-2025.5.2105-universal
+2025-05-21 19:23:41.135 [info] Marked extension as uninstalled eamodio.gitlens-2025.5.2017-universal
+2025-05-21 19:23:41.138 [info] Extension installed successfully: eamodio.gitlens file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-05-21 19:23:41.439 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/rust-lang.rust-analyzer-0.4.2468-linux-x64: rust-lang.rust-analyzer
+2025-05-21 19:23:41.449 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/rust-lang.rust-analyzer-0.4.2468-linux-x64
+2025-05-21 19:23:41.489 [info] Marked extension as uninstalled rust-lang.rust-analyzer-0.4.2467-linux-x64
+2025-05-21 19:23:41.495 [info] Extension installed successfully: rust-lang.rust-analyzer file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-05-21 19:24:54.855 [info] [127.0.0.1][83f6e088][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-05-21 19:25:22.654 [info] [127.0.0.1][83f6e088][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-05-21 19:25:22.655 [info] [127.0.0.1][779f5c7c][ManagementConnection] New connection established.
+2025-05-21 19:25:22.661 [info] [127.0.0.1][dee95e0b][ExtensionHostConnection] New connection established.
+2025-05-21 19:25:22.668 [info] [127.0.0.1][dee95e0b][ExtensionHostConnection] <1339> Launched Extension Host Process.
+2025-05-21 19:25:37.379 [info] [127.0.0.1][779f5c7c][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-05-21 19:30:22.868 [info] [127.0.0.1][83f6e088][ManagementConnection] The reconnection short grace time of 5m has expired, so the connection will be disposed.
+2025-05-21 19:30:23.100 [info] [127.0.0.1][411bd178][ExtensionHostConnection] <1253> Extension Host Process exited with code: 0, signal: null.
