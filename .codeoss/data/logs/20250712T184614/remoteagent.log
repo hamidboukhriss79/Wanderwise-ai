@@ -1,0 +1,43 @@
+2025-07-12 18:46:14.964 [info] 
+
+
+
+
+2025-07-12 18:46:14.964 [info] Extension host agent started.
+2025-07-12 18:46:15.342 [info] Marked extension as removed eamodio.gitlens-2025.6.2905-universal
+2025-07-12 18:46:15.342 [info] Marked extension as removed rangav.vscode-thunder-client-2.35.2-universal
+2025-07-12 18:46:15.342 [info] Marked extension as removed rust-lang.rust-analyzer-0.4.2518-linux-x64
+2025-07-12 18:46:15.408 [info] Deleted marked for removal extension from disk eamodio.gitlens /home/hamidboukhriss79/.codeoss/extensions/eamodio.gitlens-2025.6.2905-universal
+2025-07-12 18:46:15.409 [info] Deleted marked for removal extension from disk rust-lang.rust-analyzer /home/hamidboukhriss79/.codeoss/extensions/rust-lang.rust-analyzer-0.4.2518-linux-x64
+2025-07-12 18:46:15.410 [info] Deleted marked for removal extension from disk rangav.vscode-thunder-client /home/hamidboukhriss79/.codeoss/extensions/rangav.vscode-thunder-client-2.35.2-universal
+2025-07-12 18:46:20.308 [info] [127.0.0.1][5b870bb7][ManagementConnection] New connection established.
+2025-07-12 18:46:20.395 [info] [127.0.0.1][f7ee1be3][ExtensionHostConnection] New connection established.
+2025-07-12 18:46:21.242 [info] [127.0.0.1][f7ee1be3][ExtensionHostConnection] <1247> Launched Extension Host Process.
+2025-07-12 18:46:42.589 [error] [File Watcher] Unexpected error: inotify_add_watch on '/home/hamidboukhriss79/.cache/cloud-code/CLOUDCODE_UPDATE_CSV_KEY_libraries.csv' failed: No such file or directory (EUNKNOWN) (path: /home/hamidboukhriss79)
+2025-07-12 18:46:42.590 [error] [File Watcher (universal)] inotify_add_watch on '/home/hamidboukhriss79/.cache/cloud-code/CLOUDCODE_UPDATE_CSV_KEY_libraries.csv' failed: No such file or directory
+2025-07-12 18:47:00.504 [info] Getting Manifest... angular.ng-template
+2025-07-12 18:47:00.504 [info] Getting Manifest... eamodio.gitlens
+2025-07-12 18:47:00.504 [info] Getting Manifest... ms-toolsai.jupyter-renderers
+2025-07-12 18:47:00.504 [info] Getting Manifest... rust-lang.rust-analyzer
+2025-07-12 18:47:00.690 [info] [127.0.0.1][5b870bb7][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-07-12 18:47:00.717 [info] Installing extension: angular.ng-template {"productVersion":{"version":"1.99.3-cde","date":"2025-06-10T07:11:58.134Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"}}
+2025-07-12 18:47:00.858 [info] Installing extension: ms-toolsai.jupyter-renderers {"productVersion":{"version":"1.99.3-cde","date":"2025-06-10T07:11:58.134Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"}}
+2025-07-12 18:47:01.115 [info] Installing extension: rust-lang.rust-analyzer {"installPreReleaseVersion":true,"productVersion":{"version":"1.99.3-cde","date":"2025-06-10T07:11:58.134Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"}}
+2025-07-12 18:47:01.226 [info] Installing extension: eamodio.gitlens {"installPreReleaseVersion":true,"productVersion":{"version":"1.99.3-cde","date":"2025-06-10T07:11:58.134Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"}}
+2025-07-12 18:47:03.159 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/ms-toolsai.jupyter-renderers-1.3.0-universal: ms-toolsai.jupyter-renderers
+2025-07-12 18:47:03.176 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/ms-toolsai.jupyter-renderers-1.3.0-universal
+2025-07-12 18:47:03.241 [info] Marked extension as removed ms-toolsai.jupyter-renderers-1.1.0-universal
+2025-07-12 18:47:03.275 [info] Extension installed successfully: ms-toolsai.jupyter-renderers file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-07-12 18:47:03.793 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/eamodio.gitlens-2025.7.1205-universal: eamodio.gitlens
+2025-07-12 18:47:03.868 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/eamodio.gitlens-2025.7.1205-universal
+2025-07-12 18:47:03.969 [info] Marked extension as removed eamodio.gitlens-2025.7.105-universal
+2025-07-12 18:47:03.970 [info] Extension installed successfully: eamodio.gitlens file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-07-12 18:47:04.258 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/rust-lang.rust-analyzer-0.4.2536-linux-x64: rust-lang.rust-analyzer
+2025-07-12 18:47:04.389 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/rust-lang.rust-analyzer-0.4.2536-linux-x64
+2025-07-12 18:47:04.572 [info] Marked extension as removed rust-lang.rust-analyzer-0.4.2520-linux-x64
+2025-07-12 18:47:04.573 [info] Extension installed successfully: rust-lang.rust-analyzer file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-07-12 18:47:05.022 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/angular.ng-template-20.1.1-universal: angular.ng-template
+2025-07-12 18:47:05.094 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/angular.ng-template-20.1.1-universal
+2025-07-12 18:47:05.138 [info] Marked extension as removed angular.ng-template-20.0.0-universal
+2025-07-12 18:47:05.146 [info] Extension installed successfully: angular.ng-template file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-07-12 18:47:07.403 [info] [127.0.0.1][f7ee1be3][ExtensionHostConnection] <1247> Extension Host Process exited with code: 0, signal: null.

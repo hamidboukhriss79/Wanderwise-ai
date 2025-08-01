@@ -165,3 +165,16 @@ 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
 git init
 git config user.name "Hamidtazi79"
 git config user.email "hamidboukhriss02@gmail.com"
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com/hamidtazi79/Wanderwisesmart.git
+git push -u origin main
+git remote set-url origin https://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@github.com/hamidtazi79/Wanderwisesmart.git
+git push -u origin main
+wanderwisesmart
+"wanderwisesmart"
+mkdir wanderwise-app
+cd wanderwise-appmkdir wanderwise-app
+cd wanderwise-app
+touch index.js

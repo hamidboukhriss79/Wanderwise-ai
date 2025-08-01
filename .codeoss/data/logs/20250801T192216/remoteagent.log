@@ -1,0 +1,40 @@
+2025-08-01 19:22:16.866 [info] 
+
+
+
+
+2025-08-01 19:22:16.892 [info] Extension host agent started.
+2025-08-01 19:22:17.180 [info] Marked extension as removed angular.ng-template-20.0.0-universal
+2025-08-01 19:22:17.261 [info] Deleted marked for removal extension from disk rust-lang.rust-analyzer /home/hamidboukhriss79/.codeoss/extensions/rust-lang.rust-analyzer-0.4.2520-linux-x64
+2025-08-01 19:22:17.261 [info] Deleted marked for removal extension from disk eamodio.gitlens /home/hamidboukhriss79/.codeoss/extensions/eamodio.gitlens-2025.7.105-universal
+2025-08-01 19:22:17.265 [info] Deleted marked for removal extension from disk angular.ng-template /home/hamidboukhriss79/.codeoss/extensions/angular.ng-template-20.0.0-universal
+2025-08-01 19:22:17.265 [info] Deleted marked for removal extension from disk ms-toolsai.jupyter-renderers /home/hamidboukhriss79/.codeoss/extensions/ms-toolsai.jupyter-renderers-1.1.0-universal
+2025-08-01 19:22:27.470 [info] [127.0.0.1][423670ea][ManagementConnection] New connection established.
+2025-08-01 19:22:27.501 [info] [127.0.0.1][e9749041][ExtensionHostConnection] New connection established.
+2025-08-01 19:22:28.369 [info] [127.0.0.1][e9749041][ExtensionHostConnection] <1250> Launched Extension Host Process.
+2025-08-01 19:23:06.095 [info] Getting Manifest... eamodio.gitlens
+2025-08-01 19:23:06.095 [info] Getting Manifest... ms-azuretools.vscode-containers
+2025-08-01 19:23:06.096 [info] Getting Manifest... rangav.vscode-thunder-client
+2025-08-01 19:23:06.096 [info] Getting Manifest... rust-lang.rust-analyzer
+2025-08-01 19:23:06.465 [info] Installing extension: rangav.vscode-thunder-client {"productVersion":{"version":"1.99.3-cde","date":"2025-07-27T07:11:39.763Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"}}
+2025-08-01 19:23:06.577 [info] Installing extension: ms-azuretools.vscode-containers {"productVersion":{"version":"1.99.3-cde","date":"2025-07-27T07:11:39.763Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"}}
+2025-08-01 19:23:06.585 [info] Installing extension: rust-lang.rust-analyzer {"installPreReleaseVersion":true,"productVersion":{"version":"1.99.3-cde","date":"2025-07-27T07:11:39.763Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"}}
+2025-08-01 19:23:06.720 [info] Installing extension: eamodio.gitlens {"installPreReleaseVersion":true,"productVersion":{"version":"1.99.3-cde","date":"2025-07-27T07:11:39.763Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"}}
+2025-08-01 19:23:07.532 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/rangav.vscode-thunder-client-2.37.2-universal: rangav.vscode-thunder-client
+2025-08-01 19:23:07.545 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/rangav.vscode-thunder-client-2.37.2-universal
+2025-08-01 19:23:07.600 [info] Marked extension as removed rangav.vscode-thunder-client-2.35.3-universal
+2025-08-01 19:23:07.624 [info] Extension installed successfully: rangav.vscode-thunder-client file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-08-01 19:23:07.712 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/ms-azuretools.vscode-containers-2.1.0-universal: ms-azuretools.vscode-containers
+2025-08-01 19:23:07.736 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/ms-azuretools.vscode-containers-2.1.0-universal
+2025-08-01 19:23:07.804 [info] Extension installed successfully: ms-azuretools.vscode-containers file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-08-01 19:23:07.808 [info] Marked extension as removed ms-azuretools.vscode-containers-2.0.3-universal
+2025-08-01 19:23:08.308 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/eamodio.gitlens-2025.8.105-universal: eamodio.gitlens
+2025-08-01 19:23:08.357 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/eamodio.gitlens-2025.8.105-universal
+2025-08-01 19:23:08.413 [info] Marked extension as removed eamodio.gitlens-2025.7.1205-universal
+2025-08-01 19:23:08.414 [info] Extension installed successfully: eamodio.gitlens file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-08-01 19:23:08.636 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/rust-lang.rust-analyzer-0.4.2559-linux-x64: rust-lang.rust-analyzer
+2025-08-01 19:23:08.647 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/rust-lang.rust-analyzer-0.4.2559-linux-x64
+2025-08-01 19:23:08.690 [info] Marked extension as removed rust-lang.rust-analyzer-0.4.2536-linux-x64
+2025-08-01 19:23:08.691 [info] Extension installed successfully: rust-lang.rust-analyzer file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-08-01 19:24:33.742 [info] [127.0.0.1][e9749041][ExtensionHostConnection] The client has reconnected.
+2025-08-01 19:24:33.851 [info] [127.0.0.1][423670ea][ManagementConnection] The client has reconnected.

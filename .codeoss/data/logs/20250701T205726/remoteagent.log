@@ -1,0 +1,79 @@
+2025-07-01 20:57:26.834 [info] 
+
+
+
+
+2025-07-01 20:57:26.852 [info] Extension host agent started.
+2025-07-01 20:57:27.239 [info] Marked extension as removed eamodio.gitlens-2025.6.1805-universal
+2025-07-01 20:57:27.240 [info] Marked extension as removed pkief.material-icon-theme-5.23.0-universal
+2025-07-01 20:57:27.240 [info] Marked extension as removed rust-lang.rust-analyzer-0.4.2502-linux-x64
+2025-07-01 20:57:27.355 [info] Deleted marked for removal extension from disk eamodio.gitlens /home/hamidboukhriss79/.codeoss/extensions/eamodio.gitlens-2025.6.1805-universal
+2025-07-01 20:57:27.357 [info] Deleted marked for removal extension from disk rust-lang.rust-analyzer /home/hamidboukhriss79/.codeoss/extensions/rust-lang.rust-analyzer-0.4.2502-linux-x64
+2025-07-01 20:57:27.357 [info] Deleted marked for removal extension from disk pkief.material-icon-theme /home/hamidboukhriss79/.codeoss/extensions/pkief.material-icon-theme-5.23.0-universal
+2025-07-01 20:57:31.752 [info] [127.0.0.1][9eeae1e6][ManagementConnection] New connection established.
+2025-07-01 20:57:31.837 [info] [127.0.0.1][cb6f3712][ExtensionHostConnection] New connection established.
+2025-07-01 20:57:32.730 [info] [127.0.0.1][cb6f3712][ExtensionHostConnection] <1247> Launched Extension Host Process.
+2025-07-01 20:57:49.848 [info] Getting Manifest... eamodio.gitlens
+2025-07-01 20:57:49.848 [info] Getting Manifest... rangav.vscode-thunder-client
+2025-07-01 20:57:49.848 [info] Getting Manifest... rust-lang.rust-analyzer
+2025-07-01 20:57:50.564 [info] Installing extension: rust-lang.rust-analyzer {"installPreReleaseVersion":true,"productVersion":{"version":"1.99.3-cde","date":"2025-06-10T07:11:58.134Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"}}
+2025-07-01 20:57:50.579 [info] Installing extension: rangav.vscode-thunder-client {"productVersion":{"version":"1.99.3-cde","date":"2025-06-10T07:11:58.134Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"}}
+2025-07-01 20:57:50.704 [info] Installing extension: eamodio.gitlens {"installPreReleaseVersion":true,"productVersion":{"version":"1.99.3-cde","date":"2025-06-10T07:11:58.134Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","external":"file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json","path":"/home/hamidboukhriss79/.codeoss/extensions/extensions.json","scheme":"file"}}
+2025-07-01 20:57:52.031 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/rangav.vscode-thunder-client-2.35.3-universal: rangav.vscode-thunder-client
+2025-07-01 20:57:52.081 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/rangav.vscode-thunder-client-2.35.3-universal
+2025-07-01 20:57:52.143 [info] Marked extension as removed rangav.vscode-thunder-client-2.35.2-universal
+2025-07-01 20:57:52.196 [info] Extension installed successfully: rangav.vscode-thunder-client file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-07-01 20:57:52.991 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/eamodio.gitlens-2025.7.105-universal: eamodio.gitlens
+2025-07-01 20:57:53.044 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/eamodio.gitlens-2025.7.105-universal
+2025-07-01 20:57:53.128 [info] Extension installed successfully: eamodio.gitlens file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-07-01 20:57:53.152 [info] Marked extension as removed eamodio.gitlens-2025.6.2905-universal
+2025-07-01 20:57:53.502 [info] Extracted extension to file:///home/hamidboukhriss79/.codeoss/extensions/rust-lang.rust-analyzer-0.4.2520-linux-x64: rust-lang.rust-analyzer
+2025-07-01 20:57:53.515 [info] Renamed to /home/hamidboukhriss79/.codeoss/extensions/rust-lang.rust-analyzer-0.4.2520-linux-x64
+2025-07-01 20:57:53.555 [info] Marked extension as removed rust-lang.rust-analyzer-0.4.2518-linux-x64
+2025-07-01 20:57:53.556 [info] Extension installed successfully: rust-lang.rust-analyzer file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
+2025-07-01 20:58:53.321 [info] [127.0.0.1][cb6f3712][ExtensionHostConnection] The client has reconnected.
+2025-07-01 20:58:53.387 [info] [127.0.0.1][9eeae1e6][ManagementConnection] The client has reconnected.
+2025-07-01 21:00:41.631 [info] [127.0.0.1][9eeae1e6][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-07-01 21:00:41.990 [info] [127.0.0.1][cb6f3712][ExtensionHostConnection] <1247> Extension Host Process exited with code: 0, signal: null.
+2025-07-01 21:01:06.865 [info] [127.0.0.1][e8888d15][ManagementConnection] New connection established.
+2025-07-01 21:01:07.014 [info] [127.0.0.1][7d667c36][ExtensionHostConnection] New connection established.
+2025-07-01 21:01:07.021 [info] [127.0.0.1][7d667c36][ExtensionHostConnection] <1370> Launched Extension Host Process.
+2025-07-01 21:01:25.485 [info] [127.0.0.1][e8888d15][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-07-01 21:01:30.908 [info] [127.0.0.1][7d667c36][ExtensionHostConnection] <1370> Extension Host Process exited with code: 0, signal: null.
+2025-07-01 21:12:32.732 [info] [127.0.0.1][87b7f44d][ManagementConnection] New connection established.
+2025-07-01 21:12:32.819 [info] [127.0.0.1][610e425f][ExtensionHostConnection] New connection established.
+2025-07-01 21:12:32.825 [info] [127.0.0.1][610e425f][ExtensionHostConnection] <1472> Launched Extension Host Process.
+2025-07-01 21:13:02.754 [info] [127.0.0.1][87b7f44d][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-07-01 21:13:02.757 [error] #13: https://open-vsx.org/vscode/gallery/rust-lang/rust-analyzer/latest - error GET Canceled
+2025-07-01 21:13:08.197 [info] [127.0.0.1][610e425f][ExtensionHostConnection] <1472> Extension Host Process exited with code: 0, signal: null.
+2025-07-01 21:13:43.377 [info] [127.0.0.1][309e8e49][ManagementConnection] New connection established.
+2025-07-01 21:13:43.522 [info] [127.0.0.1][dc804a8a][ExtensionHostConnection] New connection established.
+2025-07-01 21:13:43.529 [info] [127.0.0.1][dc804a8a][ExtensionHostConnection] <1548> Launched Extension Host Process.
+2025-07-01 21:14:15.477 [info] [127.0.0.1][309e8e49][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-07-01 21:14:21.185 [info] [127.0.0.1][dc804a8a][ExtensionHostConnection] <1548> Extension Host Process exited with code: 0, signal: null.
+2025-07-01 21:14:32.032 [info] [127.0.0.1][75e2c100][ManagementConnection] New connection established.
+2025-07-01 21:14:32.059 [info] [127.0.0.1][317caab9][ExtensionHostConnection] New connection established.
+2025-07-01 21:14:32.065 [info] [127.0.0.1][317caab9][ExtensionHostConnection] <1983> Launched Extension Host Process.
+2025-07-01 21:16:32.770 [info] [127.0.0.1][75e2c100][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-07-01 21:47:07.278 [info] [127.0.0.1][75e2c100][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-07-01 21:47:07.280 [info] [127.0.0.1][317caab9][ExtensionHostConnection] The client has reconnected.
+2025-07-01 21:47:07.283 [info] [127.0.0.1][75e2c100][ManagementConnection] The client has reconnected.
+2025-07-01 21:48:01.496 [info] [127.0.0.1][75e2c100][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-07-01 21:48:41.128 [info] [127.0.0.1][75e2c100][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-07-01 21:48:41.129 [info] [127.0.0.1][317caab9][ExtensionHostConnection] The client has reconnected.
+2025-07-01 21:48:41.195 [info] [127.0.0.1][75e2c100][ManagementConnection] The client has reconnected.
+2025-07-01 21:49:11.376 [info] [127.0.0.1][75e2c100][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-07-01 21:49:34.863 [info] [127.0.0.1][75e2c100][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-07-01 21:49:34.863 [info] [127.0.0.1][75e2c100][ManagementConnection] The client has reconnected.
+2025-07-01 21:49:34.937 [info] [127.0.0.1][317caab9][ExtensionHostConnection] The client has reconnected.
+2025-07-01 21:51:06.524 [info] [127.0.0.1][317caab9][ExtensionHostConnection] The client has reconnected.
+2025-07-01 21:51:06.685 [info] [127.0.0.1][75e2c100][ManagementConnection] The client has reconnected.
+2025-07-01 21:51:50.401 [info] [127.0.0.1][317caab9][ExtensionHostConnection] The client has reconnected.
+2025-07-01 21:51:50.463 [info] [127.0.0.1][75e2c100][ManagementConnection] The client has reconnected.
+2025-07-01 21:52:43.310 [info] [127.0.0.1][317caab9][ExtensionHostConnection] The client has reconnected.
+2025-07-01 21:52:43.383 [info] [127.0.0.1][75e2c100][ManagementConnection] The client has reconnected.
+2025-07-01 21:53:36.809 [info] [127.0.0.1][75e2c100][ManagementConnection] The client has reconnected.
+2025-07-01 21:53:36.923 [info] [127.0.0.1][317caab9][ExtensionHostConnection] The client has reconnected.
+2025-07-01 21:54:58.640 [info] [127.0.0.1][75e2c100][ManagementConnection] The client has reconnected.
+2025-07-01 21:54:58.719 [info] [127.0.0.1][317caab9][ExtensionHostConnection] The client has reconnected.
+2025-07-01 21:55:51.879 [info] [127.0.0.1][75e2c100][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...

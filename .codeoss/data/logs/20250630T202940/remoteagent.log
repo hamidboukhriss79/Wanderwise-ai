@@ -50,3 +50,57 @@
 2025-06-30 20:47:55.380 [info] [127.0.0.1][fd9a8af5][ExtensionHostConnection] The client has reconnected.
 2025-06-30 20:48:52.202 [info] [127.0.0.1][3d7bdd51][ManagementConnection] The client has reconnected.
 2025-06-30 20:48:52.235 [info] [127.0.0.1][fd9a8af5][ExtensionHostConnection] The client has reconnected.
+2025-06-30 20:52:00.422 [info] [127.0.0.1][3d7bdd51][ManagementConnection] The client has reconnected.
+2025-06-30 20:52:00.491 [info] [127.0.0.1][fd9a8af5][ExtensionHostConnection] The client has reconnected.
+2025-06-30 20:52:57.857 [info] [127.0.0.1][3d7bdd51][ManagementConnection] The client has reconnected.
+2025-06-30 20:52:57.941 [info] [127.0.0.1][fd9a8af5][ExtensionHostConnection] The client has reconnected.
+2025-06-30 20:54:58.398 [info] [127.0.0.1][3d7bdd51][ManagementConnection] The client has reconnected.
+2025-06-30 20:54:58.436 [info] [127.0.0.1][fd9a8af5][ExtensionHostConnection] The client has reconnected.
+2025-06-30 20:59:39.928 [info] [127.0.0.1][3d7bdd51][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-06-30 21:17:10.383 [info] [127.0.0.1][3d7bdd51][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-06-30 21:17:10.383 [info] [127.0.0.1][db88f201][ManagementConnection] New connection established.
+2025-06-30 21:17:10.439 [info] [127.0.0.1][d1591cf6][ExtensionHostConnection] New connection established.
+2025-06-30 21:17:10.446 [info] [127.0.0.1][d1591cf6][ExtensionHostConnection] <4599> Launched Extension Host Process.
+2025-06-30 21:18:36.839 [info] [127.0.0.1][db88f201][ManagementConnection] The client has reconnected.
+2025-06-30 21:18:36.932 [info] [127.0.0.1][d1591cf6][ExtensionHostConnection] The client has reconnected.
+2025-06-30 21:19:08.792 [info] [127.0.0.1][db88f201][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-06-30 21:21:18.904 [info] [127.0.0.1][db88f201][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-06-30 21:21:18.905 [info] [127.0.0.1][d1591cf6][ExtensionHostConnection] The client has reconnected.
+2025-06-30 21:21:18.964 [info] [127.0.0.1][db88f201][ManagementConnection] The client has reconnected.
+2025-06-30 21:21:22.717 [info] [127.0.0.1][db88f201][ManagementConnection] The client has reconnected.
+2025-06-30 21:21:22.819 [info] [127.0.0.1][d1591cf6][ExtensionHostConnection] The client has reconnected.
+2025-06-30 21:22:04.303 [info] [127.0.0.1][db88f201][ManagementConnection] The client has reconnected.
+2025-06-30 21:22:04.494 [info] [127.0.0.1][d1591cf6][ExtensionHostConnection] The client has reconnected.
+2025-06-30 21:22:10.503 [info] [127.0.0.1][3d7bdd51][ManagementConnection] The reconnection short grace time of 5m has expired, so the connection will be disposed.
+2025-06-30 21:22:10.767 [info] [127.0.0.1][fd9a8af5][ExtensionHostConnection] <3553> Extension Host Process exited with code: 0, signal: null.
+2025-06-30 21:23:31.354 [info] [127.0.0.1][db88f201][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-06-30 21:24:06.932 [info] [127.0.0.1][db88f201][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-06-30 21:24:06.933 [info] [127.0.0.1][d1591cf6][ExtensionHostConnection] The client has reconnected.
+2025-06-30 21:24:07.020 [info] [127.0.0.1][db88f201][ManagementConnection] The client has reconnected.
+2025-06-30 21:25:36.785 [info] [127.0.0.1][d1591cf6][ExtensionHostConnection] The client has reconnected.
+2025-06-30 21:25:36.849 [info] [127.0.0.1][db88f201][ManagementConnection] The client has reconnected.
+2025-06-30 21:25:58.248 [info] [127.0.0.1][db88f201][ManagementConnection] The client has reconnected.
+2025-06-30 21:25:58.313 [info] [127.0.0.1][d1591cf6][ExtensionHostConnection] The client has reconnected.
+2025-06-30 21:28:06.895 [info] [127.0.0.1][db88f201][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-06-30 21:35:01.259 [info] [127.0.0.1][db88f201][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-06-30 21:35:01.260 [info] [127.0.0.1][db88f201][ManagementConnection] The client has reconnected.
+2025-06-30 21:35:01.295 [info] [127.0.0.1][d1591cf6][ExtensionHostConnection] The client has reconnected.
+2025-06-30 21:37:40.556 [info] [127.0.0.1][db88f201][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-06-30 21:37:42.920 [info] [127.0.0.1][db88f201][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-06-30 21:37:42.920 [info] [127.0.0.1][d1591cf6][ExtensionHostConnection] The client has reconnected.
+2025-06-30 21:37:42.992 [info] [127.0.0.1][db88f201][ManagementConnection] The client has reconnected.
+2025-06-30 21:40:06.346 [info] [127.0.0.1][db88f201][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-06-30 21:41:13.891 [info] [127.0.0.1][db88f201][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-06-30 21:41:13.892 [info] [127.0.0.1][db88f201][ManagementConnection] The client has reconnected.
+2025-06-30 21:41:14.082 [info] [127.0.0.1][d1591cf6][ExtensionHostConnection] The client has reconnected.
+2025-06-30 21:42:36.908 [info] [127.0.0.1][d1591cf6][ExtensionHostConnection] The client has reconnected.
+2025-06-30 21:42:36.960 [info] [127.0.0.1][db88f201][ManagementConnection] The client has reconnected.
+2025-06-30 21:43:09.060 [info] [127.0.0.1][db88f201][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-06-30 21:43:52.820 [info] [127.0.0.1][db88f201][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-06-30 21:43:52.821 [info] [127.0.0.1][d1591cf6][ExtensionHostConnection] The client has reconnected.
+2025-06-30 21:43:52.889 [info] [127.0.0.1][db88f201][ManagementConnection] The client has reconnected.
+2025-06-30 21:44:50.909 [info] [127.0.0.1][db88f201][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-06-30 21:45:36.865 [info] [127.0.0.1][db88f201][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-06-30 21:45:36.866 [info] [127.0.0.1][db88f201][ManagementConnection] The client has reconnected.
+2025-06-30 21:45:37.168 [info] [127.0.0.1][d1591cf6][ExtensionHostConnection] The client has reconnected.
+2025-06-30 21:46:32.658 [info] [127.0.0.1][db88f201][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
