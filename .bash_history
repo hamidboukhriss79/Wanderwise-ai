@@ -178,3 +178,5 @@ mkdir wanderwise-app
 cd wanderwise-appmkdir wanderwise-app
 cd wanderwise-app
 touch index.js
+git init
+echo "# Wanderwise-ai" >> README.md

@@ -38,3 +38,65 @@
 2025-08-01 19:23:08.691 [info] Extension installed successfully: rust-lang.rust-analyzer file:///home/hamidboukhriss79/.codeoss/extensions/extensions.json
 2025-08-01 19:24:33.742 [info] [127.0.0.1][e9749041][ExtensionHostConnection] The client has reconnected.
 2025-08-01 19:24:33.851 [info] [127.0.0.1][423670ea][ManagementConnection] The client has reconnected.
+2025-08-01 19:26:44.603 [info] [127.0.0.1][423670ea][ManagementConnection] The client has reconnected.
+2025-08-01 19:26:44.664 [info] [127.0.0.1][e9749041][ExtensionHostConnection] The client has reconnected.
+2025-08-01 19:27:52.982 [info] [127.0.0.1][423670ea][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-08-01 19:29:30.725 [info] [127.0.0.1][423670ea][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-08-01 19:29:30.725 [info] [127.0.0.1][423670ea][ManagementConnection] The client has reconnected.
+2025-08-01 19:29:30.791 [info] [127.0.0.1][e9749041][ExtensionHostConnection] The client has reconnected.
+2025-08-01 19:30:22.953 [info] [127.0.0.1][423670ea][ManagementConnection] The client has reconnected.
+2025-08-01 19:30:23.031 [info] [127.0.0.1][e9749041][ExtensionHostConnection] The client has reconnected.
+2025-08-01 19:31:29.368 [info] [127.0.0.1][423670ea][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-08-01 19:31:36.535 [info] [127.0.0.1][423670ea][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-08-01 19:31:36.536 [info] [127.0.0.1][e9749041][ExtensionHostConnection] The client has reconnected.
+2025-08-01 19:31:36.619 [info] [127.0.0.1][423670ea][ManagementConnection] The client has reconnected.
+2025-08-01 19:32:14.602 [info] [127.0.0.1][e9749041][ExtensionHostConnection] The client has reconnected.
+2025-08-01 19:32:14.681 [info] [127.0.0.1][423670ea][ManagementConnection] The client has reconnected.
+2025-08-01 19:33:21.968 [info] [127.0.0.1][423670ea][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-08-01 19:33:22.284 [info] [127.0.0.1][e9749041][ExtensionHostConnection] <1250> Extension Host Process exited with code: 0, signal: null.
+2025-08-01 19:33:29.029 [info] [127.0.0.1][daa34a6a][ManagementConnection] New connection established.
+2025-08-01 19:33:29.031 [info] [127.0.0.1][ad1213be][ExtensionHostConnection] New connection established.
+2025-08-01 19:33:29.037 [info] [127.0.0.1][ad1213be][ExtensionHostConnection] <1527> Launched Extension Host Process.
+2025-08-01 19:34:32.389 [info] [127.0.0.1][7ba012f2][ManagementConnection] New connection established.
+2025-08-01 19:34:32.432 [info] [127.0.0.1][0738c09b][ExtensionHostConnection] New connection established.
+2025-08-01 19:34:32.438 [info] [127.0.0.1][0738c09b][ExtensionHostConnection] <1602> Launched Extension Host Process.
+2025-08-01 19:34:37.812 [warning] RequestStore#acceptReply was called without receiving a matching request 25
+2025-08-01 19:34:37.813 [warning] RequestStore#acceptReply was called without receiving a matching request 26
+2025-08-01 19:34:37.813 [warning] RequestStore#acceptReply was called without receiving a matching request 27
+2025-08-01 19:34:37.813 [warning] RequestStore#acceptReply was called without receiving a matching request 28
+2025-08-01 19:34:37.813 [warning] RequestStore#acceptReply was called without receiving a matching request 29
+2025-08-01 19:34:37.813 [warning] RequestStore#acceptReply was called without receiving a matching request 30
+2025-08-01 19:34:37.813 [warning] RequestStore#acceptReply was called without receiving a matching request 31
+2025-08-01 19:34:37.813 [warning] RequestStore#acceptReply was called without receiving a matching request 32
+2025-08-01 19:34:37.813 [warning] RequestStore#acceptReply was called without receiving a matching request 33
+2025-08-01 19:34:37.814 [warning] RequestStore#acceptReply was called without receiving a matching request 34
+2025-08-01 19:34:37.814 [warning] RequestStore#acceptReply was called without receiving a matching request 35
+2025-08-01 19:34:37.814 [warning] RequestStore#acceptReply was called without receiving a matching request 36
+2025-08-01 19:37:18.561 [info] [127.0.0.1][ad1213be][ExtensionHostConnection] The client has reconnected.
+2025-08-01 19:38:23.587 [info] [127.0.0.1][7ba012f2][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-08-01 19:38:23.771 [info] [127.0.0.1][0738c09b][ExtensionHostConnection] <1602> Extension Host Process exited with code: 0, signal: null.
+2025-08-01 19:38:57.350 [info] [127.0.0.1][7c01a5a9][ManagementConnection] New connection established.
+2025-08-01 19:38:57.414 [info] [127.0.0.1][d9775f34][ExtensionHostConnection] New connection established.
+2025-08-01 19:38:57.420 [info] [127.0.0.1][d9775f34][ExtensionHostConnection] <1685> Launched Extension Host Process.
+2025-08-01 19:39:01.906 [warning] RequestStore#acceptReply was called without receiving a matching request 37
+2025-08-01 19:39:01.906 [warning] RequestStore#acceptReply was called without receiving a matching request 38
+2025-08-01 19:39:01.906 [warning] RequestStore#acceptReply was called without receiving a matching request 39
+2025-08-01 19:39:01.906 [warning] RequestStore#acceptReply was called without receiving a matching request 40
+2025-08-01 19:39:01.906 [warning] RequestStore#acceptReply was called without receiving a matching request 41
+2025-08-01 19:39:01.906 [warning] RequestStore#acceptReply was called without receiving a matching request 42
+2025-08-01 19:39:01.906 [warning] RequestStore#acceptReply was called without receiving a matching request 43
+2025-08-01 19:39:01.906 [warning] RequestStore#acceptReply was called without receiving a matching request 44
+2025-08-01 19:39:01.906 [warning] RequestStore#acceptReply was called without receiving a matching request 45
+2025-08-01 19:39:01.906 [warning] RequestStore#acceptReply was called without receiving a matching request 46
+2025-08-01 19:39:01.906 [warning] RequestStore#acceptReply was called without receiving a matching request 47
+2025-08-01 19:39:01.906 [warning] RequestStore#acceptReply was called without receiving a matching request 48
+2025-08-01 19:39:55.732 [info] [127.0.0.1][7c01a5a9][ManagementConnection] The client has reconnected.
+2025-08-01 19:39:55.809 [info] [127.0.0.1][daa34a6a][ManagementConnection] The client has reconnected.
+2025-08-01 19:39:55.946 [info] [127.0.0.1][ad1213be][ExtensionHostConnection] The client has reconnected.
+2025-08-01 19:39:56.029 [info] [127.0.0.1][d9775f34][ExtensionHostConnection] The client has reconnected.
+2025-08-01 19:40:38.491 [info] [127.0.0.1][daa34a6a][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-08-01 19:40:38.505 [info] [127.0.0.1][7c01a5a9][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-08-01 19:40:44.726 [info] [127.0.0.1][daa34a6a][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-08-01 19:40:44.726 [info] [127.0.0.1][7c01a5a9][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-08-01 19:40:44.727 [info] [127.0.0.1][d9775f34][ExtensionHostConnection] The client has reconnected.
+2025-08-01 19:40:44.797 [info] [127.0.0.1][7c01a5a9][ManagementConnection] The client has reconnected.
